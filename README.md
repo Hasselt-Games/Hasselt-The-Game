@@ -9,7 +9,7 @@ Verken Hasselt te voet of met de auto in een onafhankelijk 3D-spel voor Windows,
 
 ## Status
 
-Het spel is in ontwikkeling. Dit is een vroege alpha versie. Het stratenplan tot de grote ring zit in het spel, maar de speelbare regio is beperkt tot de binnenstad (Alles binnen de kleine ring + station + Dusartplein omgeving+ Blauwe boulevard). Het grootste deel van de ontwikkeling tot nu toe in het in kaart brengen van de stad. De binnenstad is ondertussen redelijk accuraat en zou goed herkenbaar moeten zijn voor Hasselaren. Toekomstige versies zullen dit nog verbeteren en vergroten (eventueel met steun en feedback vanuit de community).
+Het spel is in ontwikkeling. Dit is een hele ruwe vroege alpha versie. Het stratenplan tot de grote ring zit in het spel, maar de speelbare regio is beperkt tot de binnenstad (Alles binnen de kleine ring + station + Dusartplein omgeving+ Blauwe boulevard). Het grootste deel van de ontwikkeling tot nu toe in het in kaart brengen van de stad. De binnenstad is ondertussen redelijk accuraat en zou goed herkenbaar moeten zijn voor Hasselaren. Toekomstige versies zullen dit nog verbeteren en vergroten (eventueel met steun en feedback vanuit de community).
 Huidige mogelijkheden:
 
 - **Auto's**: in- en uitstappen. Auto modellen hebben eigen eigenschappen. Botsingen en schade. Het verkeer houdt rekening met de verkeerslichten en de rijrichting.
@@ -20,15 +20,7 @@ Huidige mogelijkheden:
 
 ## Missie 1:
 
-Vertrek op de Grote Markt en haal Robby op in The Barrel. Je vindt hem binnen op de dansvloer. Spreek hem aan en wandel met hem naar de auto.
-
-## Help Hasselt herkenbaarder maken
-
-- **Kaartfeedback** — Vermeld de straat, het dichtstbijzijnde huisnummer of herkenningspunt en de richting waarin je keek. Beschrijf wat er in het echt anders is.
-- **Spelbugs** — Vermeld je versie, wat je net deed en hoe we het probleem kunnen herhalen.
-
-Gebruik hiervoor de formulieren onder **Issues**. Verwijder privégegevens uit screenshots en deel geen API-sleutels of volledige logbestanden.
-
+Vertrek op de Grote Markt en haal Robby op. Je vindt hem binnen op de dansvloer. Spreek hem aan en wandel met hem naar de auto.
 
 ## Alpha 0.1.1 voor Windows
 
@@ -37,6 +29,14 @@ Bekijk de [downloads onder Releases](https://github.com/Hasselt-Games/Hasselt-Th
 1. Pak de volledige zip uit in een eigen map op een Windows-pc (64-bit).
 2. Laat de mappen `Engine` en `Hasselt` naast `Hasselt.exe` staan.
 3. Dubbelklik op `Hasselt.exe`. Bij de eerste start kan het even duren voordat de Grote Markt verschijnt.
+
+## Help Hasselt herkenbaarder maken
+
+- **Kaartfeedback** — Vermeld de straat, het dichtstbijzijnde huisnummer of herkenningspunt en de richting waarin je keek. Beschrijf wat er in het echt anders is.
+- **Spelbugs** — Vermeld je versie, wat je net deed en hoe we het probleem kunnen herhalen.
+
+Gebruik hiervoor de formulieren onder **Issues**. Verwijder privégegevens uit screenshots en deel geen API-sleutels of volledige logbestanden.
+
 
 ## Bediening
 
