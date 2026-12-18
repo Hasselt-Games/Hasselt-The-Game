@@ -1,0 +1,11 @@
+# Alleen de gecontroleerde documentatie en meldingsformulieren
+/*
+!/.gitignore
+!/README.md
+!/ROADMAP.md
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/bug.yml
+!/.github/ISSUE_TEMPLATE/kaart.yml
