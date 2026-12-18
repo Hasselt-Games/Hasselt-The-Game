@@ -50,3 +50,11 @@ Bekijk de [downloads onder Releases](https://github.com/Hasselt-Games/Hasselt-Th
 | Missies bekijken | J |
 | Achtergrondgeluid van de straat aan- of uitzetten | F8 (standaard uit) |
 | Pauzeren | Esc |
+
+## Licentie en gebruik
+
+Je mag de alpha gratis spelen en testen. Eigen gameplayvideo’s, livestreams en screenshots zijn welkom, ook met monetisatie voor zover de rechten van derden dat toelaten. Deel voor het spel zelf de [officiële downloadlink](https://github.com/Hasselt-Games/Hasselt-The-Game/releases).
+
+Lees vóór installatie de [gebruikersovereenkomst](EULA.md), de [spellicentie](LICENSE.md) en de [bronvermeldingen van derden](THIRD_PARTY_NOTICES.md).
+
+Kaartgegevens © [OpenStreetMap-bijdragers](https://www.openstreetmap.org/copyright) onder de [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Bron – Digitaal Vlaanderen, Vlaamse overheid.
