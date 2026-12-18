@@ -1,0 +1,18 @@
+name: Kaartfeedback
+description: Meld een afwijking tussen de spelwereld en Hasselt.
+title: "[Kaart] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Straat, herkenningspunt en kijkrichting
+      placeholder: Aan de ingang van de parking bij Holiday Inn, richting de slagboom
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: Wat ziet er in Hasselt anders uit?
+      description: Voeg eventueel een screenshot uit het spel toe zonder privégegevens.
+    validations:
+      required: true
