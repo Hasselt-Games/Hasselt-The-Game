@@ -8,10 +8,10 @@ Verken Hasselt te voet of met de auto in een onafhankelijk 3D-spel voor Windows,
 Het spel is in ontwikkeling. Dit is een vroege alpha versie. Het stratenplan tot de grote ring zit in het spel, maar de speelbare regio is beperkt tot de binnenstad (Alles binnen de kleine ring + station + Dusartplein omgeving+ Blauwe boulevard). Het grootste deel van de ontwikkeling tot nu toe in het in kaart brengen van de stad. De binnenstad is ondertussen redelijk accuraat en zou goed herkenbaar moeten zijn voor Hasselaren. Toekomstige versies zullen dit nog verbeteren en vergroten (eventueel met steun en feedback vanuit de community).
 Huidige mogelijkheden:
 
--**Auto's**: in- en uitstappen. Auto modellen hebben eigen eigenschappen. Botsingen en schade. Het verkeer houdt rekening met de verkeerslichten en de rijrichting.
--**Enkele interieurs**: de kathedraal, het dak van de TT-toren, Dusartplein en Molenpoort parkeergarages
--**Rugzak** met wat essentieel gereedschap
--**Een missie** ja, slechts 1 missie. Op verzoek gemaakt. De missie is niet verplicht. Je kan ook gewoon wat vrij rondlummelen in de stad.
+- **Auto's**: in- en uitstappen. Auto modellen hebben eigen eigenschappen. Botsingen en schade. Het verkeer houdt rekening met de verkeerslichten en de rijrichting.
+- **Enkele interieurs**: de kathedraal, het dak van de TT-toren, Dusartplein en Molenpoort parkeergarages
+- **Rugzak** met wat essentieel gereedschap
+- **Een missie** ja, slechts 1 missie. Op verzoek gemaakt. De missie is niet verplicht. Je kan ook gewoon wat vrij rondlummelen in de stad.
 
 
 ## Missie 1:
@@ -41,7 +41,6 @@ Bekijk de [downloads onder Releases](https://github.com/Hasselt-Games/Hasselt-Th
 | Wandelen of rijden | ZQSD, WASD of de pijltjestoetsen |
 | Rondkijken | Muis |
 | Instappen, uitstappen of iemand aanspreken | E of F |
-| Robby antwoorden | Klik op je keuze of gebruik de pijltjestoetsen en Enter. Ook 1 en 2 werken. |
 | Kaart openen | M of Tab |
 | Rugzak openen | I |
 | Missies bekijken | J |
