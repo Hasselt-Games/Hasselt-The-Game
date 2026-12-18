@@ -2,7 +2,9 @@
 /*
 !/.gitignore
 !/README.md
-!/ROADMAP.md
+!/LICENSE.md
+!/EULA.md
+!/THIRD_PARTY_NOTICES.md
 !/.github/
 /.github/*
 !/.github/ISSUE_TEMPLATE/
