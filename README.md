@@ -24,3 +24,25 @@ Vertrek op de Grote Markt en haal Robby op in The Barrel. Je vindt hem binnen op
 
 Gebruik hiervoor de formulieren onder **Issues**. Verwijder privégegevens uit screenshots en deel geen API-sleutels of volledige logbestanden.
 
+
+## Alpha 0.1.1 voor Windows
+
+Bekijk de [downloads onder Releases](https://github.com/Hasselt-Games/Hasselt-The-Game/releases). Kies bij **Assets** het bestand `Hasselt-The-Game-Alpha-0.1.1-Win64.zip` (1,05 GB).
+
+1. Pak de volledige zip uit in een eigen map op een Windows-pc (64-bit).
+2. Laat de mappen `Engine` en `Hasselt` naast `Hasselt.exe` staan.
+3. Dubbelklik op `Hasselt.exe`. Bij de eerste start kan het even duren voordat de Grote Markt verschijnt.
+
+## Bediening
+
+| Actie | Toetsen |
+| --- | --- |
+| Wandelen of rijden | ZQSD, WASD of de pijltjestoetsen |
+| Rondkijken | Muis |
+| Instappen, uitstappen of iemand aanspreken | E of F |
+| Robby antwoorden | Klik op je keuze of gebruik de pijltjestoetsen en Enter. Ook 1 en 2 werken. |
+| Kaart openen | M of Tab |
+| Rugzak openen | I |
+| Missies bekijken | J |
+| Achtergrondgeluid van de straat aan- of uitzetten | F8 (standaard uit) |
+| Pauzeren | Esc |
