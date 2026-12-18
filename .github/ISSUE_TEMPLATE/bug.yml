@@ -1,0 +1,23 @@
+name: Spelfout
+description: Meld een probleem met de missie, besturing, fysica, prestaties of het geluid.
+title: "[Spelfout] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Welke versie speel je?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Waar was je en wat deed je?
+      description: Vermeld ook de actieve missie en of je te voet of met de auto was.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Wat gebeurde er en wat verwachtte je?
+    validations:
+      required: true
