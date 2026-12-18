@@ -3,6 +3,10 @@
 Verken Hasselt te voet of met de auto in een onafhankelijk 3D-spel voor Windows, gebouwd in Unreal Engine.
 
 
+[![Bekijk de intro van Hasselt: The Game op YouTube](https://i.ytimg.com/vi/PUZ9jmRYnos/maxresdefault.jpg)](https://youtu.be/PUZ9jmRYnos)
+
+[▶ Bekijk de intro op YouTube](https://youtu.be/PUZ9jmRYnos)
+
 ## Status
 
 Het spel is in ontwikkeling. Dit is een vroege alpha versie. Het stratenplan tot de grote ring zit in het spel, maar de speelbare regio is beperkt tot de binnenstad (Alles binnen de kleine ring + station + Dusartplein omgeving+ Blauwe boulevard). Het grootste deel van de ontwikkeling tot nu toe in het in kaart brengen van de stad. De binnenstad is ondertussen redelijk accuraat en zou goed herkenbaar moeten zijn voor Hasselaren. Toekomstige versies zullen dit nog verbeteren en vergroten (eventueel met steun en feedback vanuit de community).
